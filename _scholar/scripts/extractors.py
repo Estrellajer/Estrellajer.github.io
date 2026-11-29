@@ -6,6 +6,33 @@ from bs4 import BeautifulSoup
 def clean_text(s: str) -> str:
     return re.sub(r'\s+', ' ', (s or '')).strip()
 
+
+def _parse_en_date(s: str) -> tuple[str, float]:
+    """Parse English 'Month DD, YYYY' or 'MM/DD/YYYY' into (YYYY-MM-DD, timestamp)."""
+    txt = clean_text(s)
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%m/%d/%Y", "%Y-%m-%d"):
+        try:
+            dt = datetime.strptime(txt, fmt).replace(tzinfo=timezone.utc)
+            return dt.strftime("%Y-%m-%d"), dt.timestamp()
+        except ValueError:
+            pass
+    m = re.search(r'\b([A-Za-z]{3,9})\s+(\d{1,2}),\s+(20\d{2})\b', txt)
+    if m:
+        for fmt in ("%b %d %Y", "%B %d %Y"):
+            try:
+                dt = datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", fmt).replace(tzinfo=timezone.utc)
+                return dt.strftime("%Y-%m-%d"), dt.timestamp()
+            except ValueError:
+                pass
+    m_us = re.search(r'\b(\d{1,2})/(\d{1,2})/(20\d{2})\b', txt)
+    if m_us:
+        try:
+            dt = datetime(int(m_us.group(3)), int(m_us.group(1)), int(m_us.group(2)), tzinfo=timezone.utc)
+            return dt.strftime("%Y-%m-%d"), dt.timestamp()
+        except ValueError:
+            pass
+    return "", 0.0
+
 def extract_scholar_entries(html: str, scholar: dict) -> list:
     name = scholar.get("name", "")
     base_url = scholar.get("url", "")
@@ -464,6 +491,75 @@ def extract_scholar_entries(html: str, scholar: dict) -> list:
                     entries.append({"title": full_title, "link": link, "published": pub_date, "timestamp": ts})
         except Exception:
             pass
+        if entries:
+            return entries[:10]
+
+    # 19. Scale AI Research Blog (labs.scale.com)
+    if "labs.scale.com" in base_url or "scale ai" in name.lower():
+        seen = set()
+        for a in soup.select("a[href^='/blog/']"):
+            href = a.get("href", "")
+            if not href or href in seen:
+                continue
+            h3 = a.find(["h3", "h2", "h4"])
+            title = clean_text(h3.get_text()) if h3 else ""
+            if not title or len(title) < 6:
+                continue
+            ds, ts = _parse_en_date(a.get_text(" ", strip=True))
+            if not ds:
+                continue
+            seen.add(href)
+            entries.append({"title": title, "link": urljoin(base_url, href), "published": ds, "timestamp": ts})
+        entries.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
+        if entries:
+            return entries[:10]
+
+    # 20. OpenAI Alignment (alignment.openai.com)
+    if "alignment.openai.com" in base_url or "openai alignment" in name.lower():
+        seen = set()
+        for a in soup.select("a[href*='/index/']"):
+            href = a.get("href", "")
+            if not href or href in seen or href == "/research/index/":
+                continue
+            t_el = a.find("time")
+            ds, ts = _parse_en_date(t_el.get_text() if t_el else "")
+            if not ds:
+                continue
+            title_el = a.select_one("span.text-h5, h2, h3, h4")
+            if not title_el:
+                for sp in a.find_all("span"):
+                    cls = sp.get("class") or []
+                    if "sr-only" not in cls and len(clean_text(sp.get_text())) > 8:
+                        title_el = sp
+                        break
+            title = clean_text(title_el.get_text()) if title_el else ""
+            if not title or len(title) < 6:
+                continue
+            seen.add(href)
+            entries.append({"title": title, "link": urljoin(base_url, href), "published": ds, "timestamp": ts})
+        entries.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
+        if entries:
+            return entries[:10]
+
+    # 21. Anthropic Research & Engineering (anthropic.com/research, anthropic.com/engineering)
+    if "anthropic.com" in base_url or "anthropic" in name.lower():
+        seen = set()
+        for a in soup.select("a[href^='/research/']"):
+            href = a.get("href", "")
+            if not href or "/team/" in href or href in seen:
+                continue
+            p = a.parent
+            t_el = a.find("time") or (p.find("time") if p else None)
+            ds, ts = _parse_en_date(t_el.get_text() if t_el else "")
+            if not ds:
+                continue
+            h_el = a.find(["h1", "h2", "h3", "h4", "span"]) or a
+            title = clean_text(h_el.get_text())
+            if not title or len(title) < 6:
+                continue
+            seen.add(href)
+            entries.append({"title": title, "link": urljoin(base_url, href), "published": ds, "timestamp": ts})
+        entries.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
         if entries:
             return entries[:10]
 

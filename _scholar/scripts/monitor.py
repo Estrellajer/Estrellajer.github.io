@@ -2104,6 +2104,18 @@ def _extract_timestamp_and_date(text: str, link: str = "") -> tuple:
         except ValueError:
             pass
 
+    # 1.5 US date format: MM/DD/YYYY (e.g. 11/10/2026)
+    match_us = re.search(r'\b(\d{1,2})/(\d{1,2})/(20[0-2]\d)\b', text)
+    if match_us:
+        try:
+            m, d, y = int(match_us.group(1)), int(match_us.group(2)), int(match_us.group(3))
+            if 1 <= m <= 12 and 1 <= d <= 31:
+                dt = datetime(y, m, d, tzinfo=timezone.utc)
+                if dt.timestamp() <= max_valid_ts:
+                    return dt.timestamp(), f"{y:04d}-{m:02d}-{d:02d}"
+        except ValueError:
+            pass
+
     # 2. Chinese date format: YYYY年MM月(DD日)?
     match_zh = re.search(r'\b(20[0-2]\d)年(\d{1,2})月(?:(\d{1,2})日)?', text)
     if match_zh:

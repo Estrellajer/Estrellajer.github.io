@@ -1511,3 +1511,128 @@ scholars:
   - NLP
   affiliation: HKUST
   watch: publications
+- name: Scale AI Research
+  url: https://labs.scale.com/
+  category: blog
+  site_type: personal_website
+  selectors:
+  - a[href^='/blog/']
+  - main
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - Agents
+  - Post-Training
+  - Multimodal
+  affiliation: Scale AI
+  watch: blog
+- name: OpenAI Alignment
+  url: https://alignment.openai.com/
+  category: blog
+  site_type: personal_website
+  selectors:
+  - a[href*='/index/']
+  - main
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - Alignment
+  - Safety
+  affiliation: OpenAI
+  watch: blog
+- name: Anthropic Research
+  url: https://www.anthropic.com/research
+  category: blog
+  site_type: personal_website
+  selectors:
+  - a[href^='/research/']
+  - main
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - Alignment
+  - Safety
+  - LLM
+  affiliation: Anthropic
+  watch: blog
+- name: Anthropic Engineering
+  url: https://www.anthropic.com/engineering
+  category: blog
+  site_type: personal_website
+  selectors:
+  - a[href^='/research/']
+  - main
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - Engineering
+  - Agents
+  - LLM
+  affiliation: Anthropic
+  watch: blog
+- name: 长琴
+  url: https://yam.gift/
+  rss_url: https://yam.gift/atom.xml
+  category: blog
+  site_type: personal_website
+  selectors:
+  - article
+  - main
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - LLM
+  - Embodied
+  affiliation: ''
+  watch: blog
+- name: 吴继鹏
+  url: https://wujipeng.com/zh/about/
+  rss_url: https://wujipeng.com/zh/writeups/index.xml
+  category: blog
+  site_type: personal_website
+  selectors:
+  - main
+  - article
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - AI
+  - Systems
+  affiliation: ''
+  watch: blog
