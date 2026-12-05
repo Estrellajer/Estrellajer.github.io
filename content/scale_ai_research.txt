@@ -1,0 +1,15 @@
+Dec 2, 2026
+Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves
+Today we’re introducing RSI Bench and sharing our initial results. About 60 AI researchers contributed 45 tasks spanning 10 areas of AI research and development, from choosing training data and designing model architectures to improving inference efficiency and building better evaluators.
+
+Agents Dec 1, 2026
+Introducing Cooperation Bench: Measuring How Well AI Agents Work with People
+Introducing Cooperation Bench: We built 75 dynamic workplace tasks set inside Star Property Management, a simulated company spanning 21 staff, 41 outside contacts, and 11 live enterprise tools running on Scale's open-source AgentEnv framework.
+
+Physical AI Nov 17, 2026
+Measuring Robot Data Diversity: Insights from 20,000 Hours of Real-World Data
+We are collecting one of the largest corpora of highly diverse multi-embodiment robot data. Here, we analyze more than 20,000 hours of our loco-manipulation data and take a deeper look at what the robot does, what it handles, where it works, and how all of it looks to a model.
+
+Agents Nov 12, 2026
+BARC-Bench: When benign workplace requests lead AI agents to cause harm
+When we delegate tasks to an AI agent, we often emphasize the task description and the overall goal of the task. We are rarely explicit about how an agent should safely complete the task and what boundaries the agent should adhere to. Often, these boundaries are often left unsaid because they’re common sense or only discoverable after exploring the workspace.
