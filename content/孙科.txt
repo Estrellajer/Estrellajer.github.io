@@ -1,0 +1,23 @@
+Selected Preprints / Publications [ Full Publications ]
+[7] CurveRL: Principled Distribution-Aware Context Reweighting for LLM Reasoning .
+Ke Sun*, Yizhou Zhao*, Jiayi Xin, Qi Long, Weijie Su .
+NeurIPS 2026 [ Slides ] [ Code ]
+[6] ARMA-Design: Optimal Treatment Allocation Strategies for A/B Testing in Partially Observable Experiments .
+Ke Sun, Linglong Kong, Hongtu Zhu, Chengchun Shi.
+Journal of the American Statistical Association (Theory and Methods) 2026 [ Slides ] [ Code ]
+[5] Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning .
+Ke Sun * , Hongming Zhang* , Jun Jin, Chao Gao, Xi Chen, Wulong Liu, Linglong Kong.
+ICLR 2026 [ Slides ] [ Code ]
+[ 4 ] Intrinsic Benefits of Being Categorical Distributional: Uncertainty-aware Regularized Exploration in Reinforcement Learning .
+Ke Sun , Yingnan Zhao, Enze Shi, Yafei Wang, Xiaodong Yan, Bei Jiang, Linglong Kong.
+NeurIPS 2025 [ Slides ]
+[ 3 ] Distributional Reinforcement Learning with Regularized Wasserstein Loss .
+Ke Sun , Yingnan Zhao, Wulong Liu, Bei Jiang, Linglong Kong.
+NeurIPS 2024 [ Slides ] [ C ode ]
+[2] Damped Anderson Mixing for Deep Reinforcement Learning: Acceleration, Convergence, and Stabilization
+Ke Sun *, Yafei Wang*, Yi Liu, Yingnan Zhao, Bo Pan, Shangling Jui, Bei Jiang, Linglong Kong. ( * equal contribution in alphabetical order).
+NeurIPS 2021 [ Slides ] [ C ode ]
+[1] AdaGCN: AdaBoosting Graph Convolutional Networks into Deep Models
+Ke Sun , Zhanxing Zhu, Zhouchen Lin.
+ICLR 2021 [ Slides ] [ C ode ]
+* denotes equal contribution

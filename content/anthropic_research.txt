@@ -1,0 +1,55 @@
+Alignment
+
+Economics
+
+Frontier Red Team
+
+Interpretability
+
+Societal Impacts
+
+Claude solves two open problems in the physics of black holes
+
+Investigating vault particles with Claude
+
+AI for scientific discovery: How researchers use Claude
+
+How AI agents shape experts’ judgment calls
+
+Understanding the acceleration in AI capabilities
+
+The political economy of multi-agent governance
+
+A new dwarf planet, hidden in public data
+
+Can coding agents accelerate social science?
+
+Measuring model capabilities for pacing the frontier
+
+Looking back on the 2026 midterms
+
+Wellbeing and AI use: A study of 2,000 Claude users
+
+Migrating our Messages API to Rust
+
+Working with AI
+
+Updating our coordinated vulnerability disclosure policy timelines
+
+Building strong safety evaluations
+
+Testing Claude on real-world electronics design
+
+Teaching AI to build scientific models
+
+The components of agent memory
+
+Progress on provable inference for large language models
+
+Early progress on accelerating drug development with Claude
+
+An alignment assessment of the UK AISI cybertesting incident
+
+How Claude designed protein binders against scorpion neurotoxins
+
+Working at the frontier shapes expectations for the future

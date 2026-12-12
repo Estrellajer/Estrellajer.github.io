@@ -1,0 +1,59 @@
+Migrating our Messages API to Rust
+
+The components of agent memory
+
+Redesigning source control at Anthropic
+
+Read more
+
+Building strong safety evaluations
+
+How we contain Claude across products
+
+An update on recent Claude Code quality reports
+
+Scaling Managed Agents: Decoupling the brain from the hands
+
+How we built Claude Code auto mode: a safer way to skip permissions
+
+Harness design for long-running application development
+
+Eval awareness in Claude Opus 4.6’s BrowseComp performance
+
+Building a C compiler with a team of parallel Claudes
+
+Quantifying infrastructure noise in agentic coding evals
+
+Designing AI-resistant technical evaluations
+
+Demystifying evals for AI agents
+
+Effective harnesses for long-running agents
+
+Introducing advanced tool use on the Claude Developer Platform
+
+Code execution with MCP: Building more efficient agents
+
+Beyond permission prompts: making Claude Code more secure and autonomous
+
+Equipping agents for the real world with Agent Skills
+
+Effective context engineering for AI agents
+
+A postmortem of three recent issues
+
+Writing effective tools for agents — with agents
+
+Desktop Extensions: One-click MCP server installation for Claude Desktop
+
+Confidential Inference via Trusted Virtual Machines
+
+Alignment
+
+Economics
+
+Frontier Red Team
+
+Interpretability
+
+Societal Impacts

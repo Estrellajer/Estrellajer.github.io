@@ -1,0 +1,7 @@
+Agentic Video Motion Editing with Point Tracks
+Cheng-De Fan , Mian-Heng Shan , Ming-Lun Lee , Kun-Ru Wu , Yu-Chee Tseng , Yao-Chih Lee , Jia-Bin Huang , Yu-Lun Liu
+arXiv 2026
+Paper (PDF) Project page
+TL;DR
+We edit what happens in a video, not just how it looks, by having a coding agent rewrite measured point tracks into target motions that a track-conditioned video model then follows.
+Video & Motion Generative AI Robotics & Agents

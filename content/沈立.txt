@@ -1,0 +1,60 @@
+DUDS: Dual-stage Data Selection for Efficient Reinforcement Learning with Verifiable Rewards
+H Zheng, L Shen, Z Lin, J Lyu, Z Lu, S Xu, Y Luo, D Ye, D Tao
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+Sparse Updates Degrade Generalization More Mildly Than Optimization: Stability Analysis for Randomized Subspace Descent
+Y Liang, Y Sun, Y Cheng, H Fu, X Cao, L Shen
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+Generalization Without Compression Penalty: A Stability Analysis of Error Feedback
+Y Liang, P Wang, Y Sun, Y Liu, X Wang, X Cao, L Shen
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+S²MoE: Shared-Subspace Mixture of Sparse Experts for Model Merging
+F He, A Tang, E Yang, H Jiang, G Zhu, G Li, X Cao, L Shen
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+From Anti-Forgetting to Fast Adaptation: Continual Reinforcement Learning with World Models
+Q Zhou, Y Cai, P Wang, S Yi, Y Li, H Fu, L Shen
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+No Free Alignment: Observability-Aware Alignment for Multimodal Heterogeneous Learning
+C Xiao, P Zhao, E Yang, X Cao, H Fu, L Shen
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+RIGOR: Risk-Gated Topology Adaptation for Robust LLM Multi-Agent Reasoning
+F Ran, Y Wang, Y Li, W Lu, T Wu, S Yi, Y Wang, Q Lin, Y Wu, M Zhou, ...
+The Fortieth Annual Conference on Neural Information Processing Systems, 2026 2026
+OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection
+C Huang, J Xu, P Chen, M Wu, Y Cao, L Shen, W Ren, X Cao
+arXiv preprint arXiv:2612.04956, 2026 2026
+Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules
+T Wang, Y Chen, J Zhang, L Shen, D Wang, C Guo, J Guo
+arXiv preprint arXiv:2612.04886, 2026 2026
+Say What You Know: Probe-Gated Steering for MLLMs
+P Wei, KY Kong, S Chen, W Wang, L Shen, C Huang
+arXiv preprint arXiv:2611.39455, 2026 2026
+SCRA-CLIP: Spherical-Contextual Representation Adaptation for Zero-Shot Anomaly Detection
+P Chen, C Huang, W Wang, M Yang, Y Chen, Y Cao, W Wang, L Shen, ...
+arXiv preprint arXiv:2611.29545, 2026 2026
+dLoop: Looped Diffusion Language Models via Recurrent Latent Refinement
+H Li, P Li, M Cao, X Wang, L Shen, D Li, L Yin
+arXiv preprint arXiv:2611.26275, 2026 2026
+Towards Optimism-Pessimism Trade-off in Model-based Offline-to-Online Reinforcement Learning
+G Zhou, Y Yang, Q Duan, Q Su, W Ou, L Shen, S Ji, Y Shi, Z Zhang
+arXiv preprint arXiv:2611.22172, 2026 2026
+Pull-in Aggregation Protocol: A Receiver-Oriented Decentralized Federated Learning Paradigm
+F Shi, JK Zeng, S Tang, W Lin, Q Huang, L Shen
+IEEE Transactions on Mobile Computing, 2026 2026
+SurgeryV2: Bridging the Gap Between Model Merging and Multi-Task Learning with Deep Representation Surgery
+E Yang, L Shen, Z Wang, G Guo, X Wang, X Cao, J Zhang, D Tao
+International Journal of Computer Vision, 2026 2026
+Structural Dual Adaptation for Safe Reinforcement Learning
+R Yu, Z Song, Z Deng, Q Zhang, L Shen, J Zhang
+arXiv preprint arXiv:2611.00636, 2026 2026
+Fine-Grained Analysis of Catastrophic Forgetting in Continual Learning via Algorithmic Stability
+G Zheng, Y Sun, P Wang, E Yang, J Lyu, X Cao, D Tao, L Shen
+arXiv preprint arXiv:2610.31551, 2026 2026
+Formalizing Forgetting: Theory of Forgetting for Online Continual Learning
+R Cao, Y Cheng, L Shen
+arXiv preprint arXiv:2610.14787, 2026 2026
+RoMod: Temporal Routing Modulation via Mixture-of-Experts for Video Anomaly Detection
+C Huang, P Wei, B Wang, C Liu, W Wang, L Shen, W Ren, X Cao
+arXiv preprint arXiv:2610.05131, 2026 2026
+Pareto-Improving Adversarial Attacks with Primal-Dual Regularization
+Y Dai, L Zhang, W Tao, L Shen, J Huang, Q Tao
+arXiv preprint arXiv:2610.04652, 2026 2026

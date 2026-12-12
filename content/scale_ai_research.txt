@@ -1,0 +1,15 @@
+Multimodal Dec 11, 2026
+cmx: SOTA Lossless Compression with Per-File Models, from Text Files to LLM Fine-Tunes, Built for Under $500 with Claude Opus
+We built cmx, an open-source (MIT) compressor built on one design: rather than applying one fixed model to every input, it quickly measures the data being compressed, fits a probability model to it (no trained weights ship with cmx), and uses that model to drive an entropy coder, so the archive is about as small as the model's log loss on that input.
+
+Agents Dec 10, 2026
+INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation
+Why medical knowledge alone is not enough for AI agents to conduct clinical consultations.
+
+Agents Dec 7, 2026
+AI4Sci-Bench: Measuring Whether AI Agents Can Do Real Lab Science
+AI4Sci-Bench is 100 analysis tasks contributed by research groups from more than 10 universities, institutes, and national labs. Promising results from agents in moving scientific research forward were recognized by contributing scientists.
+
+Dec 2, 2026
+Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves
+Today we’re introducing RSI Bench and sharing our initial results. About 60 AI researchers contributed 45 tasks spanning 10 areas of AI research and development, from choosing training data and designing model architectures to improving inference efficiency and building better evaluators.
