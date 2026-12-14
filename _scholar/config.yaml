@@ -1636,3 +1636,52 @@ scholars:
   - Systems
   affiliation: ''
   watch: blog
+- name: Qiuyang Mang
+  url: https://joyemang33.github.io/blog/
+  rss_url: https://joyemang33.github.io/feed.xml
+  category: blog
+  site_type: github_pages
+  selectors:
+  - ul.post-list li
+  - a.post-title
+  - article
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  labels:
+  - blog
+  research_areas:
+  - LLM
+  - Agents
+  - RL
+  - Systems
+  affiliation: UC Berkeley
+  watch: blog
+- name: Qian Wang
+  url: https://persdre.github.io/
+  category: homepage
+  site_type: github_pages
+  selectors:
+  - '#pub-list .pub-card'
+  - .news-container
+  - main
+  remove_selectors:
+  - script
+  - style
+  - nav
+  - footer
+  - header
+  - aside
+  - .sidebar
+  labels:
+  - publications
+  - news
+  research_areas:
+  - LLM
+  - Agents
+  - Reasoning
+  affiliation: NUS
+  watch: publications

@@ -563,4 +563,59 @@ def extract_scholar_entries(html: str, scholar: dict) -> list:
         if entries:
             return entries[:10]
 
+    # 22. Qian Wang (persdre.github.io)
+    if "persdre.github.io" in base_url or "qian wang" in name.lower():
+        seen_titles = set()
+        conf_months = {
+            "aaai": 2,
+            "iclr": 5,
+            "cvpr": 6,
+            "icml": 7,
+            "acl": 8,
+            "eccv": 9,
+            "neurips": 9,
+            "colm": 10,
+            "emnlp": 11,
+            "aacl": 11,
+        }
+        for card in soup.select("#pub-list .pub-card"):
+            t_el = card.select_one(".pub-title")
+            title = clean_text(t_el.get_text()) if t_el else ""
+            if not title or len(title) < 8:
+                continue
+            key = title.lower()
+            if key in seen_titles:
+                continue
+            seen_titles.add(key)
+
+            v_el = card.select_one(".badge-venue")
+            venue = clean_text(v_el.get_text()) if v_el else ""
+            a_el = card.select_one(".pub-links a[href]")
+            link = urljoin(base_url, a_el["href"]) if a_el and a_el.get("href") else base_url
+            full_title = f"{title} · {venue}" if venue else title
+
+            pub_date, ts = "", 0.0
+            m_ar = re.search(r'arxiv\.org/(?:abs|pdf)/(\d{2})(0[1-9]|1[0-2])\.', link)
+            m_yr = re.search(r'\b(20[0-2]\d)\b', venue)
+            if m_ar:
+                y, m = 2000 + int(m_ar.group(1)), int(m_ar.group(2))
+                pub_date = f"{y:04d}-{m:02d}"
+                ts = datetime(y, m, 1, tzinfo=timezone.utc).timestamp()
+            elif m_yr:
+                yr = int(m_yr.group(1))
+                v_low = venue.lower()
+                m_num = next((m for c, m in conf_months.items() if c in v_low), None)
+                if m_num:
+                    pub_date = f"{yr:04d}-{m_num:02d}"
+                    ts = datetime(yr, m_num, 1, tzinfo=timezone.utc).timestamp()
+                else:
+                    pub_date = f"{yr:04d}"
+                    ts = datetime(yr, 1, 1, tzinfo=timezone.utc).timestamp()
+
+            entries.append({"title": full_title, "link": link, "published": pub_date, "timestamp": ts})
+
+        entries.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
+        if entries:
+            return entries[:10]
+
     return entries
