@@ -38,15 +38,15 @@
         - "Solution Reward: Modeled issue resolution with a distilled small RM (F1 0.86), explored real data correlations using TabPFN, and decomposed trajectory-level rewards into step-level actions for fine-grained credit assignment."
         - "Experience Reward: Converted pointwise scoring to role-swapped pairwise comparison with business protocol and whitelist hard constraints, boosting intra-group reward ranking for GRPO advantage estimation."
         - "Training & Deployment: GRPO training with dual rewards fully rolled out to pre-sales scenarios: session resolution +3.2pp, experience +2pp, interaction blockage rate -7pp."
-        - "Post-Training Research: Explored Rubric-Based RL and OPD; proposed protocol-level rubrics ProRubric to mitigate reward hacking (First Author, under review); collaborated on Agentic RL with TabPFN credit assignment."
+        - "Post-Training Research: Explored Rubric-Based RL and OPD; proposed protocol-level rubrics ProRubric to mitigate reward hacking (First Author, ICLR 2027); collaborated on Agentic RL with TabPFN credit assignment."
 
 - title: Publications
   type: time_table
   contents:
     - title: "Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics"
-      year: 2026
+      year: 2027
       description:
-        - First Author, Under Review
+        - First Author, Accepted by ICLR 2027 (Scores: 3,3,3 / 4)
         - "Authors: Maoqi Liu, Junwei He, Bowen Zhang, et al."
         - "Overview: Identifies that reward hacking in Rubric-RL stems from compensatory linear weighted sum rather than criteria design. Proposes reorganizing rubrics into protocol-level dimensions where scores are awarded only when full protocol conditions are met without vetoes, achieving +10.8 appropriateness gain and outperforming all baselines across 7 benchmarks."
     - title: "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling"
