@@ -40,6 +40,19 @@
         - "Training & Deployment: GRPO training with dual rewards fully rolled out to pre-sales scenarios: session resolution +3.2pp, experience +2pp, interaction blockage rate -7pp."
         - "Post-Training Research: Explored Rubric-Based RL and OPD; proposed protocol-level rubrics ProRubric to mitigate reward hacking (First Author, ICLR 2027); collaborated on Agentic RL with TabPFN credit assignment."
 
+- title: Open Source & Benchmarks
+  type: time_table
+  contents:
+    - title: "ByteDance-Seed / VeOmni (3 Merged PRs: #1266, #1264, #1265)"
+      year: 2026
+      description:
+        - "Qwen3.5 Shared Prefix Training (#1266, merged & on official roadmap): Eliminated redundant GRPO multi-rollout prefix computation for GDN + Full Attention hybrid models via chunk-boundary linear state export, tail replay, look-back window, and LM Head/varlen deduplication without modifying upstream verl (2.9-5.4x single-GPU speedup, 2.7x 8-GPU update_actor speedup, -53% memory)."
+        - "Ascend NPU Triton Kernel Fixes (#1264 / #1265, merged): Fixed tl.constexpr misuse causing per-length recompilation (9-11 s/step, -16% GRPO step time) and silent gradient amplification (1.4-3.8x) from duplicate dh0 accumulation in causal_conv1d backward."
+    - title: "AutoRLBench — RL Engineering Debugging Benchmark (6 Contributed Tasks: #142 Public + 5 Private)"
+      year: 2026
+      description:
+        - "Contributed 6 verifiable RL agent debugging tasks (public task #142 and 5 private evaluation tasks) grounded in real training failures across verl, Ray, and TRL, covering failure reproduction, causal verification, and difficulty calibration."
+
 - title: Publications
   type: time_table
   contents:
@@ -85,7 +98,7 @@
         - Outstanding University Graduate, Beijing University of Posts and Telecommunications
     - year: 2024.09
       items:
-        - Beijing Natural Science Foundation Undergraduate "QiYan" Research Grant (50,000 RMB)
+        - Beijing Natural Science Foundation "QiYan" Research Grant (Sole PI, 50,000 RMB)
     - year: 2022.10
       items:
         - 2022 National English Competition for College Students Second Prize

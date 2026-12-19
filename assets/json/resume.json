@@ -98,7 +98,7 @@
       "summary": ""
     },
     {
-      "title": "Undergraduate \"QiYan\" Research Grant (50,000 RMB)",
+      "title": "\"QiYan\" Research Grant (Sole PI, 50,000 RMB)",
       "date": "2024-09-01",
       "awarder": "Beijing Natural Science Foundation",
       "url": "",
@@ -177,6 +177,30 @@
   "interests": [],
   "references": [],
   "projects": [
+    {
+      "name": "ByteDance-Seed / VeOmni",
+      "description": "Contributed 3 merged PRs to main: Qwen3.5 shared-prefix GRPO training (#1266, on official roadmap; 2.9-5.4x single-GPU speedup, -53% memory) and Ascend NPU Triton kernel fixes (#1264, #1265; -16% GRPO step time and causal_conv1d dh0 gradient bug fix).",
+      "highlights": ["3 Merged PRs (#1266, #1264, #1265)"],
+      "keywords": ["VeOmni", "verl", "GRPO", "Triton", "Ascend NPU"],
+      "startDate": "2026-06-01",
+      "endDate": "",
+      "url": "https://github.com/ByteDance-Seed/VeOmni",
+      "roles": ["Open Source Contributor"],
+      "entity": "ByteDance-Seed",
+      "type": "Open Source"
+    },
+    {
+      "name": "AutoRLBench — RL Engineering Debugging Benchmark",
+      "description": "Contributed 6 verifiable RL agent debugging tasks (public task #142 and 5 private evaluation tasks) grounded in real training failures across verl, Ray, and TRL, covering failure reproduction, causal verification, and difficulty calibration.",
+      "highlights": ["6 Contributed Tasks (#142 Public + 5 Private)"],
+      "keywords": ["AutoRLBench", "RL Benchmark", "verl", "Ray", "TRL"],
+      "startDate": "2026-06-01",
+      "endDate": "",
+      "url": "",
+      "roles": ["Benchmark Contributor"],
+      "entity": "",
+      "type": "Benchmark"
+    },
     {
       "name": "Job Recommendation System Based on Knowledge Graphs",
       "description": "Fine-tuned open-source Paddle LLM for skill extraction and quantitative evaluation, filling gaps in job-related knowledge graphs with visual employment analytics.",
