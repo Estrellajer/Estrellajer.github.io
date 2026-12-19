@@ -1,0 +1,16 @@
+Agents Dec 17, 2026
+Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?
+Today we're releasing PSI Bench, the Personal Superintelligence Benchmark, which evaluates AI assistants on long-running personal tasks inside working replicas of real people's digital lives.
+
+Science Dec 16, 2026
+FEAL: The First Exam for Agentic Laboratories
+Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, and repetitive, taking hours that researchers would rather spend on the scientific questions that brought them to the lab.
+Today, we are sharing the first version of FEAL (The First Exam for Agentic Laboratories), built in partnership with researchers at more than 20 universities and research institutes.
+
+Physical AI Dec 15, 2026
+Agentic Robotics: Can frontier models drive a real robot?
+Recent work [1, 2] has demonstrated that frontier vision-language models can directly control robots without task-specific policy training, opening up new possibilities for robot learning.
+
+Multimodal Dec 11, 2026
+cmx: SOTA Lossless Compression with Per-File Models, from Text Files to LLM Fine-Tunes, Built for Under $500 with Claude Opus
+We built cmx, an open-source (MIT) compressor built on one design: rather than applying one fixed model to every input, it quickly measures the data being compressed, fits a probability model to it (no trained weights ship with cmx), and uses that model to drive an entropy coder, so the archive is about as small as the model's log loss on that input.
