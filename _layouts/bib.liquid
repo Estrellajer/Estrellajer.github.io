@@ -31,13 +31,26 @@
 
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-12 col-md-8{% else %}col-12{% endif %} publication-copy">
-    {% if entry.abbr or entry.arxiv or entry.code %}
+    {% if entry.abbr or entry.citations or entry.arxiv or entry.code %}
       <div class="publication-meta-row">
         {% if entry.abbr %}
           {% if site.data.venues[entry.abbr] and site.data.venues[entry.abbr].url %}
             <a class="publication-tag" href="{{ site.data.venues[entry.abbr].url }}">{{ entry.abbr }}</a>
           {% else %}
             <span class="publication-tag">{{- entry.abbr -}}</span>
+          {% endif %}
+        {% endif %}
+        {% if entry.citations %}
+          {% if entry.citations_url %}
+            <a href="{{ entry.citations_url }}" class="publication-citation-badge" title="{{ entry.citations }} citations (OpenAlex, as of Dec 2026)" aria-label="{{ entry.citations }} citations">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8H3zm11 0a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8h-7z" fill="currentColor"/></svg>
+              <span>{{ entry.citations }}</span>
+            </a>
+          {% else %}
+            <span class="publication-citation-badge" title="{{ entry.citations }} citations (OpenAlex, as of Dec 2026)" aria-label="{{ entry.citations }} citations">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8H3zm11 0a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8h-7z" fill="currentColor"/></svg>
+              <span>{{ entry.citations }}</span>
+            </span>
           {% endif %}
         {% endif %}
         {% if entry.arxiv %}

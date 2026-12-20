@@ -52,6 +52,10 @@ html {
   --hl-tag-paper-text: #9c3226;
   --hl-tag-paper-border: rgba(176, 58, 46, 0.22);
 
+  --hl-tag-cite-bg: #fdf5e6;
+  --hl-tag-cite-text: #9a5b13;
+  --hl-tag-cite-border: #ead2a6;
+
   --hl-tag-intern-bg: rgba(47, 107, 79, 0.08);
   --hl-tag-intern-text: #2f6b4f;
   --hl-tag-intern-border: rgba(47, 107, 79, 0.24);
@@ -94,6 +98,10 @@ html[data-theme="dark"] {
   --hl-tag-paper-bg: rgba(227, 115, 94, 0.1);
   --hl-tag-paper-text: #ee9381;
   --hl-tag-paper-border: rgba(227, 115, 94, 0.3);
+
+  --hl-tag-cite-bg: rgba(245, 189, 79, 0.12);
+  --hl-tag-cite-text: #f3c163;
+  --hl-tag-cite-border: rgba(245, 189, 79, 0.3);
 
   --hl-tag-intern-bg: rgba(110, 190, 150, 0.1);
   --hl-tag-intern-text: #8fcfae;
@@ -516,6 +524,33 @@ html[data-theme="dark"] .navbar.navbar-light {
     background: var(--hl-tag-paper-bg);
     color: var(--hl-tag-paper-text) !important;
     border: 1px solid var(--hl-tag-paper-border);
+  }
+
+  .publication-citation-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.22rem 0.56rem;
+    border-radius: 9999px;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-size: 0.76rem;
+    font-weight: 650;
+    line-height: 1.3;
+    text-decoration: none !important;
+    background: var(--hl-tag-cite-bg);
+    color: var(--hl-tag-cite-text) !important;
+    border: 1px solid var(--hl-tag-cite-border);
+    transition: border-color 0.18s ease;
+
+    svg {
+      width: 0.72rem;
+      height: 0.72rem;
+      flex: none;
+    }
+
+    &:hover {
+      border-color: var(--hl-tag-cite-text);
+    }
   }
 
   .publication-meta-link {

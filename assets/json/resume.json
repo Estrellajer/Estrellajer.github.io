@@ -116,28 +116,28 @@
   "publications": [
     {
       "name": "Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics",
-      "publisher": "ICLR 2027 (Scores: 3,3,3 / 4)",
+      "publisher": "ICLR 2027 (Scores: 3,3,3 / 4; Citations: 3)",
       "releaseDate": "2026-09-01",
       "url": "https://arxiv.org/abs/2609.38847",
       "summary": "Maoqi Liu, Junwei He, Bowen Zhang, Feiran Li, Wentao Ma, Rongyi Lin, Shuhan Zhong, Quan Fang. First Author. Identifies that reward hacking in Rubric-RL stems from compensatory linear weighted sum rather than criteria design. Proposes reorganizing rubrics into protocol-level dimensions where scores are awarded only when full protocol conditions are met without vetoes, achieving +10.8 appropriateness gain and outperforming all baselines across 7 benchmarks."
     },
     {
       "name": "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling",
-      "publisher": "EMNLP 2026",
+      "publisher": "EMNLP 2026 (Citations: 1)",
       "releaseDate": "2026-10-01",
       "url": "https://arxiv.org/abs/2610.08312",
       "summary": "Maoqi Liu, Quan Fang, Yufei He. First Author. Identifies the orthogonality dilemma in continual learning of LLMs, where strict orthogonal isolation discards shared knowledge. Proposes a replay-free dual-branch LoRA consolidating commonalities via adaptive null-space projection and decoupling task-specific features via prototype semantic routing, reaching 80.6% average accuracy and +7.0 over O-LoRA."
     },
     {
       "name": "NOTAM-Evolve: A Knowledge-Guided Self-Evolving Optimization Framework with LLMs for NOTAM Interpretation",
-      "publisher": "AAAI 2026",
+      "publisher": "AAAI 2026 (Citations: 6)",
       "releaseDate": "2026-01-01",
       "url": "",
       "summary": "Maoqi Liu, Quan Fang, Yuhao Wu, Can Zhao, Yang Yang, Kaiquan Cai. First Author. Accurately interpreting NOTAMs requires dynamic knowledge grounding and regulation-based reasoning. Proposes knowledge-graph-guided retrieval combined with iterative SFT/DPO self-evolution, improving 7B model accuracy from 0.458 to 0.762."
     },
     {
       "name": "Knots: A Large-Scale Multi-Agent Enhanced Expert-Annotated Dataset and LLM Prompt Optimization for NOTAM Semantic Parsing",
-      "publisher": "Advanced Engineering Informatics (ADVEI 2025)",
+      "publisher": "Advanced Engineering Informatics (ADVEI 2025; Citations: 9)",
       "releaseDate": "2025-01-01",
       "url": "",
       "summary": "Maoqi Liu, Quan Fang, Yang Yang, et al. First Author. Advances NOTAM analysis from surface extraction to domain semantic parsing. Constructs a benchmark of 12,347 expert-annotated NOTAMs across 194 FIRs using a multi-agent debate framework (F1 92% vs 57% baseline)."

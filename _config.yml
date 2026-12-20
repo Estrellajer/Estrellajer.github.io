@@ -283,6 +283,8 @@ filtered_bibtex_keywords:
     award_name,
     bibtex_show,
     blog,
+    citations,
+    citations_url,
     code,
     google_scholar_id,
     html,
