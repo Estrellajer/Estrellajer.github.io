@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-emnlp-2026-do-as-agent-do",
+        },{id: "post-qwen-svg-复现-1-codeaudio",
+        
+          title: "Qwen-SVG 复现（1）：CodeAudio",
+        
+        description: "如果只给大语言模型一段文字，不挂任何神经声码器，让它自己写出一段浏览器能直接播出来的代码——我们踩了哪些坑、排除了哪些假设，以及如何把双盲听写正确率从 0% 拉到 84.4%。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/code2audio-qwensvg-repro/";
+          
+        },
+      },{id: "post-emnlp-2026-do-as-agent-do",
         
           title: "EMNLP 2026: Do as Agent Do",
         
