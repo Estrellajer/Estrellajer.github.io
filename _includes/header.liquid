@@ -128,7 +128,7 @@
           {% endfor %}
           {% if site.cv_download_path %}
             <li class="nav-item">
-              <a class="nav-link" href="{{ site.cv_download_path | relative_url }}" download>CV</a>
+              <a class="nav-link" href="{{ site.cv_download_path | relative_url }}" target="_blank" rel="noopener">CV</a>
             </li>
           {% endif %}
           {% if site.search_enabled %}

@@ -20,8 +20,9 @@ layout: default
           <li><a href="mailto:{{ site.email }}"><i class="fa-regular fa-envelope"></i>{{ site.email }}</a></li>
           <li><a href="https://github.com/Estrellajer" target="_blank" rel="external nofollow noopener"><i class="fa-brands fa-github"></i>GitHub</a></li>
           {% if site.cv_download_path %}
-            <li><a href="{{ site.cv_download_path | relative_url }}" download><i class="fa-regular fa-file-lines"></i>CV (PDF)</a></li>
+            <li><a href="{{ site.cv_download_path | relative_url }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i>CV (PDF)</a></li>
           {% endif %}
+          <li><a href="{{ '/feed.xml' | relative_url }}"><i class="fa-solid fa-square-rss"></i>Blog RSS</a></li>
         </ul>
         {% if page.quote %}
           <figure class="vc-quote">

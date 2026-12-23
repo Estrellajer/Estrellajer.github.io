@@ -5,7 +5,7 @@
  ******************************************************************************/
 
 
-$sans-display: "Inter", system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+$sans-display: "Inter", system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
 
 @mixin palette(
   $bg, $surface, $surface-hover, $surface-alt,
@@ -440,6 +440,11 @@ html.v-c {
 
     .vc-links {
       grid-template-columns: 1fr 1fr;
+    }
+
+    .vc-quote,
+    .vc-visitors {
+      display: none;
     }
   }
 }

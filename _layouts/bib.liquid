@@ -31,7 +31,7 @@
 
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-12 col-md-8{% else %}col-12{% endif %} publication-copy">
-    {% if entry.abbr or entry.citations or entry.arxiv or entry.code %}
+    {% if entry.abbr or entry.openalex or entry.arxiv or entry.code or entry.bibtex_show %}
       <div class="publication-meta-row">
         {% if entry.abbr %}
           {% if site.data.venues[entry.abbr] and site.data.venues[entry.abbr].url %}
@@ -40,24 +40,22 @@
             <span class="publication-tag">{{- entry.abbr -}}</span>
           {% endif %}
         {% endif %}
-        {% if entry.citations %}
-          {% if entry.citations_url %}
-            <a href="{{ entry.citations_url }}" class="publication-citation-badge" title="{{ entry.citations }} citations (OpenAlex, as of Dec 2026)" aria-label="{{ entry.citations }} citations">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8H3zm11 0a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8h-7z" fill="currentColor"/></svg>
-              <span>{{ entry.citations }}</span>
-            </a>
-          {% else %}
-            <span class="publication-citation-badge" title="{{ entry.citations }} citations (OpenAlex, as of Dec 2026)" aria-label="{{ entry.citations }} citations">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8H3zm11 0a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8h-7z" fill="currentColor"/></svg>
-              <span>{{ entry.citations }}</span>
-            </span>
-          {% endif %}
+        {% assign citation_count = site.data.citations.counts[entry.openalex] %}
+        {% if citation_count and citation_count > 0 %}
+          {% capture citation_label %}{{ citation_count }} citation{% if citation_count != 1 %}s{% endif %}{% endcapture %}
+          <a href="https://openalex.org/{{ entry.openalex }}" class="publication-citation-badge" title="{{ citation_label }} (OpenAlex, as of {{ site.data.citations.updated | date: '%b %-d, %Y' }})" aria-label="{{ citation_label }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8H3zm11 0a7 7 0 0 1 7-7v3a4 4 0 0 0-4 4h4v8h-7z" fill="currentColor"/></svg>
+            <span>{{ citation_count }}</span>
+          </a>
         {% endif %}
         {% if entry.arxiv %}
           <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="publication-meta-link">arXiv</a>
         {% endif %}
         {% if entry.code %}
           <a href="{{ entry.code }}" class="publication-meta-link">Code</a>
+        {% endif %}
+        {% if entry.bibtex_show %}
+          <a class="bibtex publication-meta-link" href="#{{ entry.key }}" role="button">BibTeX</a>
         {% endif %}
       </div>
     {% endif %}
@@ -216,9 +214,6 @@
       {% endif %}
       {% if entry.doi %}
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
-      {% endif %}
-      {% if entry.bibtex_show %}
-        <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}

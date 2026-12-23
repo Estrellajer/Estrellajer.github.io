@@ -59,6 +59,8 @@ on:
       - "!FAQ.md"
       - "!INSTALL.md"
       - "!README.md"
+  schedule:
+    - cron: "17 22 * * 0" # weekly rebuild to refresh citation counts
   workflow_dispatch:
 
 permissions:
@@ -84,6 +86,11 @@ jobs:
       - name: Update _config.yml ⚙️
         run: |
           sed -i 's|^  repo:.*|  repo: ${{ github.repository }}|' _config.yml
+      - name: Update citation counts 📈
+        continue-on-error: true # an OpenAlex outage falls back to the committed counts
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python bin/update_citations.py
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
