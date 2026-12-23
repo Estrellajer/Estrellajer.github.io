@@ -196,6 +196,11 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      lang: zh-CN
 
 sass:
   style: compressed

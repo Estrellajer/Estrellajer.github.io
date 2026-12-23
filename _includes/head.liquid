@@ -31,6 +31,9 @@
   type="text/css"
   href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
 >
+{% if page.layout == 'post' and page.categories contains 'Life' %}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap">
+{% endif %}
 
 <!-- Code Syntax Highlighting -->
 <link

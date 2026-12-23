@@ -370,11 +370,11 @@ layout: default
   <ul class="blog-list">
     {% for document in archive_documents %}
       {% if document.external_source == blank %}
-        {% assign doc_chars = document.content | strip_html | strip_newlines | size %}
+        {% assign doc_words = document.content | strip_html | number_of_words: 'auto' %}
       {% else %}
-        {% assign doc_chars = document.feed_content | strip_html | strip_newlines | size %}
+        {% assign doc_words = document.feed_content | strip_html | number_of_words: 'auto' %}
       {% endif %}
-      {% assign read_time = doc_chars | divided_by: 380 | plus: 1 %}
+      {% assign read_time = doc_words | divided_by: 400 | plus: 1 %}
 
       <li class="blog-item">
         <div class="blog-item-grid{% if document.thumbnail %} blog-item-grid--with-thumb{% endif %}">

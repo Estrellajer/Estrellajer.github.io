@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang }}" class="v-c">
+<html lang="{{ page.lang | default: site.lang }}" class="v-c">
   <!-- Head -->
   <head>
     {% if page.redirect %}

@@ -3,8 +3,8 @@ layout: default
 ---
 {% assign year = page.date | date: '%Y' %}
 {% assign url_beginning = page.url | slice: 0, 6 %}
-{% assign post_chars = content | strip_html | strip_newlines | size %}
-{% assign read_time = post_chars | divided_by: 380 | plus: 1 %}
+{% assign post_words = content | strip_html | number_of_words: 'auto' %}
+{% assign read_time = post_words | divided_by: 400 | plus: 1 %}
 {% assign has_outline = false %}
 {% if content contains '<h1' or content contains '<h2' or content contains '<h3' or content contains '<h4' %}
   {% assign has_outline = true %}
@@ -30,26 +30,6 @@ layout: default
     width: 100%;
     margin: 0 auto;
     padding-top: 1.5rem;
-  }
-
-  .reading-shell {
-    display: grid;
-    grid-template-columns: 240px minmax(0, 1fr);
-    gap: 3.5rem;
-    align-items: stretch;
-    max-width: 1260px;
-    width: 100%;
-    margin: 0 auto;
-  }
-
-  .reading-shell--single {
-    grid-template-columns: minmax(0, 960px);
-    justify-content: center;
-  }
-
-  .reading-main {
-    min-width: 0;
-    max-width: 980px;
   }
 
   .reading-hero {
@@ -108,25 +88,6 @@ layout: default
     font-size: 0.8rem;
     font-weight: 550;
     text-decoration: none !important;
-  }
-
-  .reading-sidebar {
-    min-width: 0;
-    height: 100%;
-  }
-
-  .reading-sidebar[hidden] {
-    display: none;
-  }
-
-  .reading-sidebar-inner {
-    position: sticky;
-    top: 5.5rem;
-    max-height: calc(100vh - 7rem);
-    overflow-y: auto;
-    padding: 0.5rem 1.4rem 1rem 0;
-    border-right: 1px solid var(--reading-line);
-    scrollbar-width: thin;
   }
 
   .reading-sidebar-label {
@@ -902,23 +863,6 @@ layout: default
     -webkit-overflow-scrolling: touch;
   }
 
-  @media (max-width: 960px) {
-    .reading-shell {
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-    }
-
-    .reading-main {
-      order: 1;
-      max-width: 100%;
-    }
-
-    /* Completely hide desktop sidebar on mobile so it is never dumped at the bottom */
-    .reading-sidebar {
-      display: none !important;
-    }
-  }
-
   @media (min-width: 961px) {
     .reading-mobile-toc-card,
     .reading-floating-toc-btn,
@@ -955,16 +899,30 @@ layout: default
   }
 </style>
 
-<div class="reading-page">
-  <div class="reading-shell{% unless has_outline %} reading-shell--single{% endunless %}">
-    {% if has_outline %}
-      <aside class="reading-sidebar" data-reading-sidebar>
-        <div class="reading-sidebar-inner">
-          <div class="reading-sidebar-label">On This Page</div>
-          <nav class="reading-toc" data-reading-toc></nav>
+<div class="reading-page{% if page.categories contains 'Life' %} reading-page--essay{% endif %}">
+  <div class="reading-shell">
+    <aside class="reading-sidebar">
+      <div class="reading-sidebar-inner" data-reading-sidebar>
+        {% if has_outline %}
+          <div data-reading-outline>
+            <div class="reading-sidebar-label">On This Page</div>
+            <nav class="reading-toc" data-reading-toc></nav>
+          </div>
+        {% endif %}
+        {% assign more_posts = site.posts | where_exp: 'p', 'p.hidden != true' | where_exp: 'p', 'p.url != page.url' %}
+        <div data-reading-more{% if has_outline %} hidden{% endif %}>
+          <div class="reading-sidebar-label">More Posts</div>
+          <ul class="reading-more">
+            {% for p in more_posts limit: 6 %}
+              <li>
+                <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+                <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%b %-d, %Y' }}</time>
+              </li>
+            {% endfor %}
+          </ul>
         </div>
-      </aside>
-    {% endif %}
+      </div>
+    </aside>
 
     <div class="reading-main">
       <header class="reading-hero">
@@ -1127,6 +1085,13 @@ layout: default
           wrapper.appendChild(table);
         }
       });
+
+      // Fade the right edge while a wide table still has columns to scroll to
+      article.querySelectorAll('.table-responsive').forEach(function (box) {
+        const update = () => box.classList.toggle('has-more', box.scrollWidth - box.clientWidth - box.scrollLeft > 4);
+        box.addEventListener('scroll', update, { passive: true });
+        new ResizeObserver(update).observe(box);
+      });
     }
 
     {% if has_outline %}
@@ -1145,8 +1110,8 @@ layout: default
     });
 
     if (headings.length < 2) {
-      sidebar.hidden = true;
-      document.querySelector('.reading-shell')?.classList.add('reading-shell--single');
+      document.querySelector('[data-reading-outline]')?.remove();
+      document.querySelector('[data-reading-more]')?.removeAttribute('hidden');
       document.querySelector('[data-reading-mobile-toc-card]')?.remove();
       document.querySelector('[data-reading-floating-btn]')?.remove();
       document.querySelector('[data-reading-drawer]')?.remove();
@@ -1222,8 +1187,8 @@ layout: default
     });
 
     if (!rootList.children.length) {
-      sidebar.hidden = true;
-      document.querySelector('.reading-shell')?.classList.add('reading-shell--single');
+      document.querySelector('[data-reading-outline]')?.remove();
+      document.querySelector('[data-reading-more]')?.removeAttribute('hidden');
       document.querySelector('[data-reading-mobile-toc-card]')?.remove();
       document.querySelector('[data-reading-floating-btn]')?.remove();
       document.querySelector('[data-reading-drawer]')?.remove();
@@ -1308,6 +1273,16 @@ layout: default
       allTocLinks.forEach((link) => {
         link.classList.toggle('is-active', link.getAttribute('href') === `#${currentHeading.id}`);
       });
+
+      // Keep the current section visible inside a long outline
+      const active = toc.querySelector('a.is-active');
+      if (active && sidebar.scrollHeight > sidebar.clientHeight) {
+        const box = sidebar.getBoundingClientRect();
+        const row = active.getBoundingClientRect();
+        if (row.top < box.top || row.bottom > box.bottom) {
+          sidebar.scrollTop += row.top - box.top - box.height / 2;
+        }
+      }
     };
 
     setActiveHeading();

@@ -75,11 +75,11 @@ pagination:
 
     {% for post in postlist %}
       {% if post.external_source == blank %}
-        {% assign post_chars = post.content | strip_html | strip_newlines | size %}
+        {% assign post_words = post.content | strip_html | number_of_words: 'auto' %}
       {% else %}
-        {% assign post_chars = post.feed_content | strip_html | strip_newlines | size %}
+        {% assign post_words = post.feed_content | strip_html | number_of_words: 'auto' %}
       {% endif %}
-      {% assign read_time = post_chars | divided_by: 380 | plus: 1 %}
+      {% assign read_time = post_words | divided_by: 400 | plus: 1 %}
 
       <li class="blog-item">
         <div class="blog-item-grid{% if post.thumbnail %} blog-item-grid--with-thumb{% endif %}">
