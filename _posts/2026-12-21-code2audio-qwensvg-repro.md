@@ -3,7 +3,7 @@ layout: post
 title: "Qwen-SVG 复现（1）：CodeAudio"
 date: 2026-12-21 11:30:00 +0800
 description: 如果只给大语言模型一段文字，不挂任何神经声码器，让它自己写出一段浏览器能直接播出来的代码——我们踩了哪些坑、排除了哪些假设，以及如何把双盲听写正确率从 0% 拉到 84.4%。
-tags: LLM Code2Audio Qwen-SVG GRPO Post-Training
+tags: llm code2audio qwen-svg grpo post-training
 categories: Research
 mermaid:
   enabled: true

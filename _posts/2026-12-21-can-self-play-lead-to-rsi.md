@@ -3,7 +3,7 @@ layout: post
 title: "Can Self-Play Lead to RSI?"
 date: 2026-12-21 19:15:00 +0800
 description: 大模型自己出题、自己打分、自己训练，真的能实现递归自我改进（RSI）吗？从七篇代表作、三种常见问题与跨学科视角给出答案。
-tags: LLM Self-Play RSI RLVR Post-Training
+tags: llm self-play rsi rlvr post-training
 categories: Research
 ---
 
