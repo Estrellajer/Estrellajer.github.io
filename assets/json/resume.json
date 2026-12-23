@@ -4,7 +4,6 @@
     "label": "Graduate Student in Artificial Intelligence",
     "image": "",
     "email": "liumaoqi@bupt.edu.cn",
-    "phone": "+86 18537205012",
     "url": "https://estrellajer.github.io",
     "summary": "First-year graduate student at the School of Artificial Intelligence, Beijing University of Posts and Telecommunications. Research focuses on Post-Training and Continual Learning in Large Language Models.",
     "location": {
@@ -19,11 +18,6 @@
         "network": "GitHub",
         "username": "Estrellajer",
         "url": "https://github.com/Estrellajer"
-      },
-      {
-        "network": "OpenReview",
-        "username": "~Maoqi_Liu2",
-        "url": "https://openreview.net/profile?id=%7EMaoqi_Liu2"
       }
     ]
   },
