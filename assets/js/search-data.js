@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-can-self-play-lead-to-rsi",
+        },{id: "post-写于离职前-在大睡之外-我们还能做什么",
+        
+          title: "写于离职前：在大睡之外，我们还能做什么",
+        
+        description: "第一段实习的 Last Day 前，模型连续发版带来的心慌，以及从报团取暖里慢慢缓过来的一点想法。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/before-last-day/";
+          
+        },
+      },{id: "post-can-self-play-lead-to-rsi",
         
           title: "Can Self-Play Lead to RSI?",
         
