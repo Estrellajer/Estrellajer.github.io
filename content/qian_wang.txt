@@ -1,0 +1,84 @@
+NeurIPS 2026 Treat Bias as Noise: Training Bias-Robust LLM Reasoning via Reinforcement Learning RL training that treats biased cues as noise, yielding LLM reasoning that stays robust on biased prompts. Paper Qian Wang , X. Zhao, Z. Zhang, Z. Lou, N. Chen, D. Song, B. He
+
+NeurIPS 2026 BiasTrojan: LLM Judgers Are Easily Distorted by Few Hundreds of Contrastive Biased Training Data A few hundred biased training samples are enough to turn an LLM into a biased judge, and the bias survives continued post-training. Paper Zichen Tang, Zhenheng Tang, Qian Wang , G. Pan, Y. Yang, W. He, S. Shi, X. Chu, B. Li
+
+NeurIPS 2026 Evaluations & Datasets Is Your LLM-as-a-Recommender Agent Trustable? LLMs' Recommendation is Easily Hacked by Biases (Preferences) A benchmark showing LLM recommender agents in paper review, e-commerce, and hiring get swayed by injected biases even when they can find the right answer. Paper Code Zichen Tang, Z. Zhang, Qian Wang , Zhenheng Tang, B. Li, X. Chu
+
+EMNLP 2026 Findings CrossAlpha: An Annual-Report Benchmark for Cross-Market Factor Research A public annual-report benchmark testing whether firm disclosures in one market predict stock returns in another. Paper Qian Wang , Z. Tong, N. Chen, Z. Wu, B. He
+
+ICLR 2025 Financial AI Workshop Exploring LLM Cryptocurrency Trading Through Fact-Subjectivity Aware Reasoning Splits crypto-trading reasoning into factual and subjective paths, improving LLM trading decisions. Paper Code Qian Wang , Y. Gao, Z. Tang, B. Luo, N. Chen, B. He
+
+EMNLP 2024 CryptoTrade: A Reflective LLM-based Agent to Guide Zero-shot Cryptocurrency Trading A reflective LLM agent that fuses on-chain and off-chain signals for zero-shot cryptocurrency trading. Paper Code Y. Li, B. Luo, Qian Wang , N. Chen, X. Liu, B. He
+
+ACL 2025 Findings ICLR 2025 FM-Wild Workshop Oral MegaAgent: A Large-Scale Autonomous LLM-based Multi-Agent System Without Predefined SOPs An autonomous multi-agent framework that decomposes tasks, spawns agents on the fly, and coordinates up to 590 of them without predefined SOPs. Paper Code Qian Wang , T. Wang, Z. Tang, Q. Li, N. Chen, J. Liang, B. He
+
+ICML 2025 Multi-Agent Systems Workshop AgentTaxo: Dissecting and Benchmarking Token Distribution of LLM Multi-Agent Systems Dissects where tokens actually go inside LLM multi-agent systems and benchmarks their token efficiency. Paper Qian Wang , Z. Tang, N. Chen, T. Wang, B. He
+
+ACL 2026 Findings Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation Shows how tightly-coupled multi-agent LLM discussion collapses open-ended idea generation into the same few ideas. N. Chen, Y. Tong, Y. Yang, X. Zhang, Qian Wang , B. He
+
+COLM 2025 Assessing Judging Bias in Large Reasoning Models: An Empirical Study An empirical audit of large reasoning models as judges, uncovering systematic bandwagon, authority, and position biases. Paper Qian Wang , Z. Lou, Z. Tang, N. Chen, X. Zhao, W. Zhang, D. Song, B. He
+
+NeurIPS 2025 Lock-LLM Workshop Towards Evaluating Fake Reasoning Bias in Language Models Shows LLM judges reward text that merely looks like reasoning, and builds a benchmark to measure this bias. Paper Qian Wang , Z. Tang, Z. Lou, N. Chen, W. Wang, B. He
+
+Preprint 2025 JudgeLRM: Large Reasoning Models as a Judge Trains large reasoning models into better judges with judgment-oriented reinforcement learning. Paper N. Chen, Z. Hu, Q. Zou, J. Wu, Qian Wang , B. Hooi, B. He
+
+Preprint 2026 Learning to Learn-at-Test-Time: Language Agents with Learnable Adaptation Policies Language agents with learnable policies that decide how to adapt themselves at test time. Paper Z. Lou, H. Chen, Y. Li, Qian Wang , B. Hooi
+
+Preprint 2026 RL-RIG: A Generative Spatial Reasoner via Intrinsic Reflection A generative spatial reasoner that learns to reflect on its own intermediate steps via reinforcement learning. Paper T. Wang, Z. Ma, Qian Wang , X. Zhang, X. Long, B. Zhou
+
+ICLR 2026 Oral LLM DNA: Tracing Model Evolution via Functional Representations Gives every LLM a functional 'DNA' embedding, making model lineage and evolution traceable across families. Paper Z. Wu, H. Zhao, Z. Wang, J. Guo, Qian Wang , B. He
+
+AACL-IJCNLP 2026 Main LLM Agent Memory: A Survey from a Unified Representation–Management Perspective A survey unifying LLM agent memory research under one representation–management framework. Paper Z. Tang, X. He, T. Zhao, F. Wei, X. Liu, P. Dong, Qian Wang , et al.
+
+ICML 2026 Agents-in-the-Wild Workshop Parameters as Agentic Memory: Internalizing Long-Horizon Memories for Efficient LLM Agents Internalizes an agent's long-horizon memory into model parameters instead of ever-growing context. Z. Tang, F. Wei, P. Dong, X. Liu, Qian Wang , X. Chu, B. Li
+
+LOG 2025 Oral Less is More: Using Buffer Nodes to Reduce Excessive Majority Node Influence in Class Imbalance Graphs Inserts buffer nodes into graphs to damp excessive majority-class influence in imbalanced node classification. Paper Qian Wang , Z. Liu, Z. Zhang, B. Luo, B. He
+
+ICLR 2024 EX-Graph: A Pioneering Dataset Bridging Ethereum and X The first public dataset linking Ethereum transaction wallets with X (Twitter) accounts. Paper Code Qian Wang , Z. Zhang, Z. Liu, S. Lu, B. Luo, B. He
+
+NeurIPS 2024 Datasets & Benchmarks Multi-Chain Graphs of Graphs: A New Approach to Analyzing Blockchain Datasets A graphs-of-graphs dataset spanning multiple blockchains, enabling cross-chain analysis. Paper B. Luo, Z. Zhang, Qian Wang , B. He
+
+IEEE TKDE 2025 A Survey of Imbalanced Learning on Graphs: Problems, Techniques, and Future Directions A systematic survey of imbalanced learning on graphs: problems, techniques, and future directions. Paper Z. Liu, Y. Li, N. Chen, Qian Wang , B. Hooi, B. He
+
+Preprint 2025 LLM-based Human Simulations Have Not Yet Been Reliable Argues LLM-based human simulations are not yet reliable, and maps out where and why they fail. Paper Qian Wang , J. Wu, Z. Tang, B. Luo, N. Chen, W. Chen, B. He
+
+ICLR 2025 Blogposts Can LLM Simulations Truly Reflect Humanity? A Deep Dive A deep dive into whether LLM simulations truly reflect human behavior. Paper Qian Wang , Z. Tang, B. He
+
+Dec 2026
+🎉 ICLR'27: 2 papers accepted to ICLR 2027.
+Sep 2026
+🎉 NeurIPS'26: 3 papers accepted to NeurIPS 2026, including my first-author paper Treat Bias as Noise . Looking forward to seeing you in Sydney! [ Paper ]
+Sep 2026
+📝 PaperWeekly: Republished two of my RedNote posts as a combined article on research trends and acceptance rates across 42,123 ICLR papers (2017–2026), with my permission. [ Article (Chinese) ]
+Sep 2026
+🎉 AACL-IJCNLP'26: LLM Agent Memory: A Survey from a Unified Representation–Management Perspective accepted to AACL-IJCNLP 2026 Main. [ Paper ]
+Aug 2026
+🎉 EMNLP'26: CrossAlpha accepted to EMNLP 2026 Findings. See you in Budapest! [ PDF ]
+May 2026
+📈 Preprint: CrossAlpha, an annual-report benchmark covering ~3,600 firms across 5 markets with ~19M firm-pair scores. [ PDF ]
+May 2026
+🎉 ICML'26: 4 papers accepted to the Agents-in-the-Wild Workshop. See you in Seoul!
+May 2026
+🏆 Award: Outstanding Reviewer Award, EACL 2026.
+May 2026
+🎯 ICML'26: Treat Bias as Noise accepted to the AI4GOOD Workshop, with collaborators from UC Berkeley. [ PDF ]
+Apr 2026
+🎉 ACL'26: 3 papers accepted to ACL 2026 (incl. Findings).
+Jan 2026
+🌟 ICLR'26 Oral: LLM DNA accepted as an oral presentation. [ PDF ]
+Oct 2025
+🌟 LOG'25 Oral: Buffer Nodes accepted as an oral presentation. [ PDF ]
+Sep 2025
+🛡️ NeurIPS'25: Fake Reasoning Bias accepted to the Lock-LLM Workshop. [ PDF ]
+Jul 2025
+🎉 COLM'25: Assessing Judging Bias in Large Reasoning Models accepted to COLM 2025. [ PDF ]
+Jun 2025
+🤝 ICML'25: Multiple workshop papers accepted (incl. the Multi-Agent Systems Workshop), on multi-agent systems and LLMs for finance.
+May 2025
+🎉 ACL'25: MegaAgent accepted to ACL 2025 Findings. [ PDF / Code ]
+Sep 2024
+🎉 EMNLP'24: CryptoTrade accepted to EMNLP 2024 Main. [ PDF / Code ]
+Sep 2024
+📊 NeurIPS'24 D&B: Multi-Chain Graphs of Graphs accepted to the Datasets & Benchmarks track. [ PDF ]
+Jan 2024
+🎉 ICLR'24: EX-Graph accepted to ICLR 2024. [ PDF / Code ]

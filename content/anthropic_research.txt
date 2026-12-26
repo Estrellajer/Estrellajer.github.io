@@ -1,0 +1,51 @@
+Alignment
+
+Economics
+
+Frontier Red Team
+
+Interpretability
+
+Societal Impacts
+
+Anthropic Economic Index report: Undercurrents
+
+A new dwarf planet, hidden in public data
+
+Tools for building a golden library for all of mathematics
+
+Will Claude discover dark matter? No, but it can help (a lot)
+
+Sharing our current approach to aligning Claude
+
+How AI is changing AI research
+
+Progress on FlashProve: New features and improved efficiency
+
+Anthropic Economic Index data release: December 2026
+
+Understanding the acceleration in AI capabilities
+
+The political economy of multi-agent governance
+
+Can coding agents accelerate social science?
+
+Measuring model capabilities for pacing the frontier
+
+Looking back on the 2026 midterms
+
+Wellbeing and AI use: A study of 2,000 Claude users
+
+Migrating our Messages API to Rust
+
+Working with AI
+
+Claude solves two open problems in the physics of black holes
+
+Updating our coordinated vulnerability disclosure policy timelines
+
+Building strong safety evaluations
+
+Testing Claude on real-world electronics design
+
+Teaching AI to build scientific models

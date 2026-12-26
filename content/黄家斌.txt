@@ -1,0 +1,7 @@
+Tour the World Using Internet Photos
+Laith Tahboub , Vinayak Gupta , Hadi Alzayer , Jia-Bin Huang
+arXiv 2026
+Paper (PDF) Project page
+TL;DR
+We turn one reference photo and a few supporting internet photos of a place into a long, camera-controlled video tour, by fine-tuning a video world model to treat the supporting photos as evidence and the reference as the target look.
+3D & Rendering Video & Motion Generative AI

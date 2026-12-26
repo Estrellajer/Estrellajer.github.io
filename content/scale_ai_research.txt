@@ -1,0 +1,17 @@
+Evaluation and Alignment Dec 22, 2026
+Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise Deployment
+The majority of today’s enterprise benchmarks are built from synthetic workspaces. But is that truly reflective of real life?
+Real enterprise work is not a clean chain of API calls. In most companies, answers to critical questions may be buried several replies deep in a comment thread. Or in the case where a  spreadsheet was wrong last quarter, the person who knew the policy left in March, sources disagree, and someone still has to track down ground truth.
+
+Agents Dec 17, 2026
+Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?
+Today we're releasing PSI Bench, the Personal Superintelligence Benchmark, which evaluates AI assistants on long-running personal tasks inside working replicas of real people's digital lives.
+
+Agents Dec 17, 2026
+An Enterprise Guide to Agentic Customer Lifecycle Management
+Banks, retailers and streaming services spend heavily on retention and upsell offers, yet few can say whether an offer changed anyone's behavior or just paid customers who would have stayed anyway. This post describes a multi-agent system for Customer Lifecycle Management. Agents propose and set up many policies at once. Off-policy evaluation and controlled live tests then measure their true uplift. People approve what runs and what ships, and every decision is auditable.
+
+Science Dec 16, 2026
+FEAL: The First Exam for Agentic Laboratories
+Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, and repetitive, taking hours that researchers would rather spend on the scientific questions that brought them to the lab.
+Today, we are sharing the first version of FEAL (The First Exam for Agentic Laboratories), built in partnership with researchers at more than 20 universities and research institutes.

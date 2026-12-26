@@ -1,0 +1,2 @@
+CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards
+An interactive introduction to the Correct-Incorrect Prefix Score (CIPS), a leave-one-out prefix baseline for RL with verifiable rewards.
