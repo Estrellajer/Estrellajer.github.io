@@ -544,6 +544,20 @@ def extract_scholar_entries(html: str, scholar: dict) -> list:
     # 21. Anthropic Research & Engineering (anthropic.com/research, anthropic.com/engineering)
     if "anthropic.com" in base_url or "anthropic" in name.lower():
         seen = set()
+        # Listing dates live in a sibling header, and some headlines link
+        # outside /research/. Prefer these rows over duplicate featured cards.
+        for row in soup.select("article[data-listing-row]"):
+            a = row.select_one("h2 a[href], h3 a[href], h4 a[href]")
+            date = row.find("time")
+            if not a or not date or a["href"] in seen:
+                continue
+            ds, ts = _parse_en_date(date.get_text(strip=True))
+            title = clean_text(a.get_text(" ", strip=True))
+            if not ds or not title:
+                continue
+            seen.add(a["href"])
+            entries.append({"title": title, "link": urljoin(base_url, a["href"]), "published": ds, "timestamp": ts})
+
         for a in soup.select("a[href^='/research/']"):
             href = a.get("href", "")
             if not href or "/team/" in href or href in seen:
