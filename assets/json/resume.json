@@ -116,6 +116,13 @@
       "summary": "Maoqi Liu, Junwei He, Bowen Zhang, Feiran Li, Wentao Ma, Rongyi Lin, Shuhan Zhong, Quan Fang. First Author. Identifies that reward hacking in Rubric-RL stems from compensatory linear weighted sum rather than criteria design. Proposes reorganizing rubrics into protocol-level dimensions where scores are awarded only when full protocol conditions are met without vetoes, achieving +10.8 appropriateness gain and outperforming all baselines across 7 benchmarks."
     },
     {
+      "name": "Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models",
+      "publisher": "AAAI 2027",
+      "releaseDate": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.33411",
+      "summary": "Maoqi Liu, Quan Fang, Yuhao Wu, Tianle Hao, Yile Li. First Author. Introduces SELOT, which separates selective evidence construction from view-to-candidate optimal transport steering of frozen text prototypes in a low-rank spectral subspace. Improves over matched marginal-entropy steering by +1.30 accuracy points with lower calibration error, and reduces peak memory by 88.4% and latency by 29.1% relative to TPT on ImageNet-A (ViT-B/16)."
+    },
+    {
       "name": "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling",
       "publisher": "EMNLP 2026 (Citations: 1)",
       "releaseDate": "2026-10-01",

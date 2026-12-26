@@ -60,6 +60,12 @@
         - "First Author, Accepted by ICLR 2027 (Scores: 3,3,3 / 4; Citations: 3)"
         - "Authors: Maoqi Liu, Junwei He, Bowen Zhang, et al."
         - "Overview: Identifies that reward hacking in Rubric-RL stems from compensatory linear weighted sum rather than criteria design. Proposes reorganizing rubrics into protocol-level dimensions where scores are awarded only when full protocol conditions are met without vetoes, achieving +10.8 appropriateness gain and outperforming all baselines across 7 benchmarks."
+    - title: "Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models"
+      year: 2027
+      description:
+        - "First Author, Accepted by AAAI 2027 (CCF-A)"
+        - "Authors: Maoqi Liu, Quan Fang, Yuhao Wu, Tianle Hao, Yile Li"
+        - "Overview: Separates selective evidence construction from low-rank optimal transport prototype steering for source-free episodic VLM test-time adaptation while keeping both pretrained encoders frozen. Improves over matched marginal-entropy steering by +1.30 accuracy points with better calibration, and reduces peak memory by 88.4% and latency by 29.1% relative to TPT on ImageNet-A (ViT-B/16)."
     - title: "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling"
       year: 2026
       description:
