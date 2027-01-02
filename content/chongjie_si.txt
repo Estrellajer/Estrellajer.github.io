@@ -1,0 +1,6 @@
+DualEdit: Dual Editing for Knowledge Updating in Vision-Language Models
+Zhiyi Shi, Binjie Wang, Chongjie Si, Yichen Wu, Junsik Kim, Hanspeter Pfister
+2025
+See Further for Parameter Efficient Fine-tuning by Standing on the Shoulders of Decomposition
+Chongjie Si, Xiaokang Yang, Wei Shen
+arXiv 2024
